@@ -1,6 +1,7 @@
 using System;
 class Product{
-  public class Id {
+  public int Id {
     get;set;
   }
+  
 }
